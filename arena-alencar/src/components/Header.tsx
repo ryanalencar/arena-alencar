@@ -1,7 +1,7 @@
 import { contact, navItems } from "../content/site";
 import { CTAButton } from "./CTAButton";
 
-const visibleNavItems = navItems.filter((item) => item.href === "#aluguel");
+const visibleNavItems = navItems.filter((item) => ["#aluguel", "#fotos"].includes(item.href));
 
 export function Header() {
   return (
