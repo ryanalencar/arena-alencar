@@ -4,7 +4,7 @@ import { SectionHeading } from "./SectionHeading";
 
 export function RentalOptions() {
   return (
-    <section className="bg-arena-charcoal px-4 py-16 sm:px-6 lg:px-8">
+    <section id="aluguel" className="bg-arena-charcoal px-4 py-16 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           eyebrow="Aluguel"

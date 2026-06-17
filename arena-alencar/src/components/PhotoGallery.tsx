@@ -9,11 +9,11 @@ export function PhotoGallery() {
           <SectionHeading
             eyebrow="Fotos reais"
             title="Jogos, grupos e energia da Arena Alencar"
-            description="A galeria esta pronta para receber fotos reais de partidas na arena. Enquanto isso, os blocos indicam os espacos das imagens finais."
+            description="Veja a arena como ponto de encontro para partidas na areia, treinos leves e momentos entre amigos em Sucatinga."
           />
           <p className="max-w-sm text-sm leading-6 text-white/55">
-            Substitua os placeholders por imagens em `src/assets/gallery` para mostrar Beach Tennis, Volei de Praia e
-            Futevolei na Arena.
+            Um espaco para sentir o clima dos jogos, da resenha e da comunidade que se reune para Beach Tennis, Volei de
+            Praia e Futevolei.
           </p>
         </div>
         <div className="mt-10 grid gap-4 lg:grid-cols-[1.4fr_1fr_1fr]">
