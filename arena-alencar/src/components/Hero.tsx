@@ -5,7 +5,7 @@ export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden bg-arena-black">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,31,143,0.25),transparent_34%),linear-gradient(135deg,rgba(255,255,255,0.06),transparent_35%)]" />
-      <div className="motion-line absolute right-8 top-24 hidden text-8xl font-black text-arena-pink/20 sm:block">
+      <div aria-hidden="true" className="motion-line absolute right-8 top-24 hidden text-8xl font-black text-arena-pink/20 sm:block">
         ///
       </div>
       <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:px-8 lg:py-24">

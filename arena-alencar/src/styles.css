@@ -1,7 +1,7 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
+@source "./**/*.{ts,tsx}";
+@source "../index.html";
 @source inline("bg-arena-black bg-arena-charcoal bg-arena-graphite bg-arena-pink bg-arena-pinkSoft bg-arena-sand text-arena-pink shadow-glow");
 
 @theme {

@@ -1,6 +1,8 @@
 import { contact, navItems } from "../content/site";
 import { CTAButton } from "./CTAButton";
 
+const visibleNavItems = navItems.filter((item) => item.href === "#aluguel");
+
 export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-arena-black/88 backdrop-blur">
@@ -9,7 +11,7 @@ export function Header() {
           Arena <span className="text-arena-pink">Alencar</span>
         </a>
         <nav className="hidden items-center gap-5 text-sm font-semibold text-white/70 lg:flex">
-          {navItems.map((item) => (
+          {visibleNavItems.map((item) => (
             <a key={item.href} href={item.href} className="transition hover:text-arena-pink">
               {item.label}
             </a>
