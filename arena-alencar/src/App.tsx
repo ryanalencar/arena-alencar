@@ -1,7 +1,11 @@
+import { FinalCTA } from "./components/FinalCTA";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
+import { Infrastructure } from "./components/Infrastructure";
+import { LocationContact } from "./components/LocationContact";
 import { PhotoGallery } from "./components/PhotoGallery";
 import { RentalOptions } from "./components/RentalOptions";
+import { SportsSection } from "./components/SportsSection";
 
 export default function App() {
   return (
@@ -10,6 +14,10 @@ export default function App() {
       <Hero />
       <RentalOptions />
       <PhotoGallery />
+      <Infrastructure />
+      <SportsSection />
+      <LocationContact />
+      <FinalCTA />
     </main>
   );
 }
