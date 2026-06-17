@@ -27,7 +27,7 @@ export function Hero() {
             </CTAButton>
           </div>
         </div>
-        <div id="aluguel" className="grid content-center gap-4">
+        <div className="grid content-center gap-4">
           {rentalOptions.map((option, index) => (
             <article
               key={option.title}
